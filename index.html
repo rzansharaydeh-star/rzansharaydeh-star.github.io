@@ -1,11 +1,174 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>BioHealth IQ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f4f8fb;
+      color: #003049;
+    }
+
+    header {
+      background: #0a3d62;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .lang-switch {
+      margin-top: 20px;
+    }
+
+    .lang-switch button {
+      background: white;
+      color: #0a3d62;
+      border: none;
+      padding: 8px 14px;
+      margin: 0 5px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #0a3d62;
+    }
+
+    footer {
+      background: #0a3d62;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
 </head>
+
 <body>
+
+<header>
   <h1>BioHealth IQ</h1>
-  <p>الموقع قيد التجهيز 🚀</p>
+
+  <p id="hero-text-ar">
+    مصنع متخصص في معالجة بلازما الدم وفق المعايير الطبية العالمية  
+    <br> 🚧 المشروع قيد الإنشاء
+  </p>
+
+  <p id="hero-text-en" style="display:none;">
+    A specialized facility for blood plasma processing  
+    according to international medical standards  
+    <br> 🚧 Project Under Construction
+  </p>
+
+  <div class="lang-switch">
+    <button onclick="setArabic()">العربية</button>
+    <button onclick="setEnglish()">English</button>
+  </div>
+</header>
+
+<section>
+
+  <div class="card" id="about-ar">
+    <h2>من نحن</h2>
+    <p>
+      BioHealth IQ هو مشروع صناعي طبي عراقي يهدف إلى إنشاء مصنع
+      متخصص في جمع ومعالجة بلازما الدم، وفق أعلى معايير الجودة
+      والسلامة، وبما يتوافق مع تعليمات وزارة الصحة والمعايير الدولية.
+    </p>
+  </div>
+
+  <div class="card" id="about-en" style="display:none;">
+    <h2>About Us</h2>
+    <p>
+      BioHealth IQ is an Iraqi medical-industrial project aiming
+      to establish a specialized blood plasma processing facility,
+      operating under the highest quality and safety standards,
+      in compliance with international medical regulations.
+    </p>
+  </div>
+
+  <div class="card" id="services-ar">
+    <h2>خدماتنا المستقبلية</h2>
+    <ul>
+      <li>جمع بلازما الدم</li>
+      <li>معالجة وفصل البلازما</li>
+      <li>توريد البلازما للمؤسسات الطبية</li>
+      <li>الالتزام بأنظمة الجودة والسلامة الحيوية</li>
+    </ul>
+  </div>
+
+  <div class="card" id="services-en" style="display:none;">
+    <h2>Our Future Services</h2>
+    <ul>
+      <li>Blood plasma collection</li>
+      <li>Plasma processing and separation</li>
+      <li>Supplying plasma to medical institutions</li>
+      <li>Compliance with quality and biosafety systems</li>
+    </ul>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 BioHealth IQ – Iraq
+</footer>
+
+<script>
+  function setArabic() {
+    document.documentElement.lang = "ar";
+    document.body.style.direction = "rtl";
+
+    document.getElementById("hero-text-ar").style.display = "block";
+    document.getElementById("hero-text-en").style.display = "none";
+    document.getElementById("about-ar").style.display = "block";
+    document.getElementById("about-en").style.display = "none";
+    document.getElementById("services-ar").style.display = "block";
+    document.getElementById("services-en").style.display = "none";
+  }
+
+  function setEnglish() {
+    document.documentElement.lang = "en";
+    document.body.style.direction = "ltr";
+
+    document.getElementById("hero-text-ar").style.display = "none";
+    document.getElementById("hero-text-en").style.display = "block";
+    document.getElementById("about-ar").style.display = "none";
+    document.getElementById("about-en").style.display = "block";
+    document.getElementById("services-ar").style.display = "none";
+    document.getElementById("services-en").style.display = "block";
+  }
+</script>
+
 </body>
 </html>
